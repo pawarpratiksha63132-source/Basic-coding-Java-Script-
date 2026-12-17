@@ -1,4 +1,4 @@
-// miltiple object Array string print the one string on index wise 
+// miltiple object Array string print the one string on index wise ....
 // index + obj
 let obj = [
     {

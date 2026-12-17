@@ -15,7 +15,7 @@ for (let i in arr1){
 }
 
 
-// print with index and their value 
+// print with index and their value.....
 for (let i in arr1){
     console.log(i, arr1[i]);
 }
